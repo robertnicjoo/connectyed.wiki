@@ -1,3 +1,5 @@
+# Database
+
 ```
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
@@ -8,6 +10,8 @@ DB_PASSWORD=Passconnectyed!
 ```
 
 ***
+
+# Email
 
 ```
 MAIL_MAILER=smtp
@@ -22,15 +26,7 @@ MAIL_FROM_NAME="${APP_NAME}"
 
 ***
 
-```
-AUTH_GUARD="api"
-AUTH_PASSWORD_BROKER="users"
-
-AUTH_PASSWORD_TIMEOUT=10800
-JWT_TTL=60*24*7
-```
-
-***
+# ZOOM
 
 ```
 # Removed Zoom Variables
