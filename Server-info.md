@@ -1,3 +1,17 @@
+# Server
+
+```
+cpanel login: mwf8v6y733jl
+Password: Poopoogrande1
+```
+
+# SSH Access:
+
+```
+ssh -p 22 mwf8v6y733jl@208.109.19.66
+Poopoogrande1
+```
+
 # Database
 
 ```
